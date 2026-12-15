@@ -16,15 +16,9 @@ class DmgOptimizer < Formula
   end
 
   test do
-    (testpath/"fixture").mkpath
-    (testpath/"fixture/hello.txt").write "DMG Optimizer Homebrew test\n"
-    system "/usr/bin/hdiutil", "create", "-quiet", "-fs", "HFS+", "-srcfolder", "fixture",
-                                "-format", "UDZO", "input.dmg"
-    system bin/"dmg-optimizer", "input.dmg", "output.dmg", "--quick", "--jobs", "1"
-    system "/usr/bin/hdiutil", "verify", "-quiet", "output.dmg"
-    %w[input output].each do |name|
-      system "/usr/bin/hdiutil", "convert", "-quiet", "#{name}.dmg", "-format", "UDTO", "-o", "#{name}.cdr"
-    end
-    system "/usr/bin/cmp", "input.cdr", "output.cdr"
+    # DiskImages operations are tested separately outside Homebrew's test sandbox.
+    assert_match "Usage: dmg-optimizer", shell_output("#{bin}/dmg-optimizer --help")
+    assert_match "Input does not exist", shell_output("#{bin}/dmg-optimizer missing.dmg output.dmg 2>&1", 1)
+    refute_path_exists testpath/"output.dmg"
   end
 end
