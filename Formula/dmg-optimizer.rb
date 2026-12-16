@@ -1,8 +1,8 @@
 class DmgOptimizer < Formula
   desc "Optimize macOS disk images with a standalone command-line tool"
   homepage "https://github.com/RightFS/DMGOptimizer"
-  url "https://github.com/RightFS/DMGOptimizer/releases/download/v0.1.0/dmg-optimizer-0.1.0-cli-macOS-universal.zip"
-  sha256 "6ddbcf21491e696cd3d9e2d2b19d38d0c4de58e28d8c788f88ebc48aad66d770"
+  url "https://github.com/RightFS/DMGOptimizer/releases/download/v0.1.1/dmg-optimizer-0.1.1-cli-macOS-universal.zip"
+  sha256 "370121d706e2fca81d726488e81d2bb6cad34fd8551357033d25941177365241"
   license "MIT"
 
   depends_on :macos

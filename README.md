@@ -15,4 +15,4 @@ brew trust RightFS/tap/dmg-optimizer
 brew install RightFS/tap/dmg-optimizer
 ```
 
-The formula installs the upstream universal CLI binary and checks its SHA-256. No GUI, purchase, Homebrew `xz` dependency or Python is required. This is a third-party tap, not part of Homebrew Core. The upstream v0.1.0 binaries are ad-hoc signed and not notarized.
+The formula installs the upstream universal CLI binary and checks its SHA-256. No GUI, purchase, Homebrew `xz` dependency or Python is required. This is a third-party tap, not part of Homebrew Core. The upstream binaries are ad-hoc signed and not notarized.
